@@ -1,18 +1,99 @@
-# React + Vite
+# 🌦️ Weather API App – React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Weather Application built using **React JS** that fetches real-time weather data from the OpenWeatherMap API and displays weather details for any searched city.
 
-Currently, two official plugins are available:
+## 📌 Project Description
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project connects to the OpenWeatherMap API to retrieve live weather information.  
+Users can search for any city and view current weather conditions instantly.
 
-## React Compiler
+The application displays:
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- 🌡️ Temperature
+- ☁️ Weather condition
+- 💧 Humidity
+- 🌬️ Wind speed
+- 🌍 Country name
 
-Note: This will impact Vite dev & build performances.
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React JS
+- CSS3
+- JavaScript (ES6)
+- Fetch API / Axios
+- OpenWeatherMap API
+
+---
+
+## 📂 Folder Structure
+
+weather-api-react/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   ├── Weather.js
+│   │   ├── SearchBar.js
+│   │
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│
+├── .env
+├── package.json
+└── README.md
+
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the Repository
+
+git clone https://github.com/your-username/weather-api-react.git
+
+### 2. Navigate to the Project Folder
+
+cd weather-api-react
+
+### 3. Install Dependencies
+
+npm install
+
+### 4. Get API Key
+
+1. Create a free account at https://openweathermap.org/
+2. Generate your API key
+
+### 5. Create Environment File
+
+Create a `.env` file in the root directory and add:
+
+REACT_APP_WEATHER_API_KEY=your_api_key_here
+
+⚠️ Do not expose your API key publicly.
+
+### 6. Run the Application
+
+npm start
+
+The app will run at:
+http://localhost:3000
+
+
+## 🔗 API Endpoint Used
+
+https://api.openweathermap.org/data/2.5/weather?q={city name}&appid={API key}&units=metric
+
+OUTPUT:
+
+
+<img width="933" height="373" alt="Screenshot 2026-02-25 145101" src="https://github.com/user-attachments/assets/49500608-65b1-4fda-9242-ce5e44c3461c" />
+
+<img width="750" height="867" alt="Screenshot 2026-02-25 145130" src="https://github.com/user-attachments/assets/52039f50-5b5f-43a2-8b42-86a0d4fa8f38" />
+
+<img width="734" height="248" alt="Screenshot 2026-02-25 145140" src="https://github.com/user-attachments/assets/dcd711f3-4ce7-411e-8d84-bbd889a1af80" />
+
+
+
