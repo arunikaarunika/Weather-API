@@ -2,10 +2,14 @@
 
 A responsive Weather Application built using **React JS** that fetches real-time weather data from the OpenWeatherMap API and displays weather details for any searched city.
 
+
+
 ## 📌 Project Description
 
 This project connects to the OpenWeatherMap API to retrieve live weather information.  
 Users can search for any city and view current weather conditions instantly.
+
+
 
 The application displays:
 
@@ -15,7 +19,7 @@ The application displays:
 - 🌬️ Wind speed
 - 🌍 Country name
 
----
+
 
 ## 🛠️ Tech Stack
 
@@ -29,23 +33,23 @@ The application displays:
 
 ## 📂 Folder Structure
 
-weather-api-react/
-│
-├── public/
-│
-├── src/
-│   ├── components/
-│   │   ├── Weather.js
-│   │   ├── SearchBar.js
-│   │
-│   ├── App.js
-│   ├── App.css
-│   ├── index.js
-│
-├── .env
-├── package.json
-└── README.md
+weather-api-react
 
+Inside this folder:
+
+- public folder (stores static files)
+
+- src folder (main React code)
+    - components folder
+        - Weather.js (shows weather details)
+        - SearchBar.js (search city input)
+    - App.js (main app file)
+    - App.css (styling file)
+    - index.js (starting file)
+
+- .env file (stores API key)
+- package.json (project details & dependencies)
+- README.md (project explanation file)
 
 ## ⚙️ Installation & Setup
 
